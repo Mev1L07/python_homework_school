@@ -9,7 +9,7 @@ while True:
         answer = int(p)
     except ValueError:
         print("请输入数字")
-        continue        # 输入非法就重新猜
+        continue
 
     if answer > x:
         print("大了")
@@ -17,4 +17,4 @@ while True:
         print("小了")
     else:
         print(f"猜对了！答案是 {x}")
-        break           # 猜对就结束
+        break
